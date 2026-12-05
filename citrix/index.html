@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NetScaler ADM, reimagined — Akash Singh</title>
+<meta name="description" content="One console for on-premises and cloud, a new navigation and custom dashboards for network admins, grounded in research with 10+ customer organisations.">
+<link rel="canonical" href="https://akashsingh-2.github.io/portfolio/citrix/">
+<meta name="theme-color" content="#fafbfc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d11" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:title" content="NetScaler ADM, reimagined — a case study by Akash Singh">
+<meta property="og:description" content="One console for on-premises and cloud, a new navigation and custom dashboards for network admins, grounded in research with 10+ customer organisations.">
+<meta property="og:image" content="https://akashsingh-2.github.io/portfolio/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="../"><img class="brand-pic" src="../assets/img/akash-avatar.webp" width="32" height="32" alt="">Akash Singh</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="../#work">Work</a>
+      <a href="../#about">About</a>
+      <a href="../Akash_Singh_CV.pdf">CV</a>
+      <a class="btn btn-primary" href="../#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <section class="cs-hero">
+      <a class="crumb" href="../#work">← All work</a><br>
+      <div class="tags"><span class="tag">Citrix</span><span class="tag">Application delivery &amp; networking</span><span class="tag">2021–2023</span></div>
+      <h1 style="margin-top:24px">NetScaler ADM, reimagined: one console for on-premises and cloud</h1>
+      <p class="lead">Network admins were managing application delivery in two separate products, one for on-premises and one for cloud, through a navigation they found hard to use. Our design team set out a five-year north star for a single, simpler ADM experience.</p>
+      <div class="meta">
+        <div><span class="label">My role</span>Product designer in a five-person design team led by the Director of Product Design. My focus was custom dashboards.</div>
+        <div><span class="label">Research</span>90+ hours with 10+ customer organisations and 20+ users</div>
+        <div><span class="label">Scope</span>Navigation, overview and instance dashboards, and custom dashboards (create and share)</div>
+        <div><span class="label">Outcome</span>57% adoption among new ADM customers. Retention rose from 80% to 95%.</div>
+      </div>
+    </section>
+    <figure class="cs-cover">
+      <img src="../assets/img/citrix-adm-dns.webp" width="1260" height="708" alt="Redesigned NetScaler ADM console with a simplified two-level navigation including Custom Dashboard and regional dashboards, showing a DNS view with a live global anomaly map">
+    </figure>
+  </div>
+
+  <div class="wrap" style="max-width:1000px">
+    <section class="blk">
+      <span class="eyebrow">The problem</span>
+      <h3>Two products, a nested menu and scattered data</h3>
+      <p>The brief: design a simplified hybrid solution that lets IT admins monitor, manage and deliver their applications efficiently and securely, and bring traffic management (ITM) and global server load balancing (GSLB) into the same experience.</p>
+      <p>The ADM service managed only on-premises ADCs. Cloud-based delivery (CADS) lived in a separate application, and the existing workflows were hard to find and hard to follow.</p>
+    </section>
+
+    <section class="blk">
+      <span class="eyebrow">Research</span>
+      <h3>Who actually uses ADM, and for what</h3>
+      <div class="stats accent">
+        <div><b>90+</b><span>hours of research</span></div>
+        <div><b>10+</b><span>customer organisations</span></div>
+        <div><b>20+</b><span>users</span></div>
+        <div><b>5</b><span>admin roles identified</span></div>
+      </div>
+      <p style="margin-top:24px">Before talking to customers we studied our own product, information architecture and ecosystem. We benchmarked F5 BIG-IP and BIG-IQ, AVI Networks, NGINX Plus, A10 and Kemp LoadMaster on onboarding, IA, monitoring and overall experience. The research identified five distinct roles: super admin, network admin, application admin, security admin and gateway admin.</p>
+      <div class="grid2" style="margin-top:24px">
+        <div class="panel"><span class="label">Navigation</span><blockquote>“On the field, I have seen a lot of customers struggling with the nested menu.”</blockquote><p><b>Insight:</b> long-time customers had learned the left menu over time, but new users couldn't tell which category anything lived in.</p></div>
+        <div class="panel"><span class="label">Dashboards</span><blockquote>“We use ADM primarily for troubleshooting.”</blockquote><p><b>Insight:</b> most customers used ADM to monitor and troubleshoot, but the data was spread across dashboards, and comparing two apps meant drilling down again from the start.</p></div>
+      </div>
+      <p class="note"><b>The finding that shaped the design:</b> network admins, the primary persona, told us they don't monitor applications. App teams do. So a single fixed dashboard could never serve everyone.</p>
+    </section>
+
+    <section class="blk">
+      <span class="eyebrow">The design direction</span>
+      <h3>Let admins build the dashboard they need</h3>
+      <p>Instead of designing one more fixed dashboard, the direction let admins pick any tile from across ADM, build a custom dashboard (for a region, an instance set or an exec view) and share it with their team. A flatter two-level navigation put Overview, Instances, Network Functions, Gateway, HDX Insight, SSL Certificates and custom dashboards one click away.</p>
+      <div class="grid3" style="margin-top:24px">
+        <div class="panel bone"><h4>Build from any tile</h4><p>Customers asked to "select any tile and create a custom dashboard to view specific KPIs".</p></div>
+        <div class="panel bone"><h4>Share with the team</h4><p>Share flows, so an exec view doesn't overwhelm people with data they don't need.</p></div>
+        <div class="panel bone"><h4>Find it in one click</h4><p>Region and instance dashboards sit directly in the navigation.</p></div>
+      </div>
+      <p style="margin-top:28px">The work moved from whiteboarding and mind maps through low-fidelity iterations and internal reviews to high-fidelity prototypes tested with customers. I also maintained the design system behind ITM and ADM so the new patterns stayed consistent across the suite.</p>
+    </section>
+
+    <section class="blk">
+      <span class="eyebrow">Customer feedback on the prototypes</span>
+      <div class="decision">
+        <p class="q">“Far superior.”</p>
+        <div class="grid">
+          <div><span class="label">Customer, prototype review</span><p>“Honestly it was difficult to move around… the revamped version looks much better.”</p></div>
+          <div><span class="label">Customer, prototype review</span><p>“This dashboard you have over here for instances… is just awesome!”</p></div>
+        </div>
+      </div>
+      <p style="margin-top:24px">Feedback also showed what to do next: add user groups to custom dashboards, let users identify instances by host name as well as IP address, and make the data more trustworthy.</p>
+    </section>
+
+    <section class="blk">
+      <span class="eyebrow">Outcome</span>
+      <h3>Adoption and retention moved</h3>
+      <div class="stats">
+        <div><b>57%</b><span>adoption among new ADM customers</span></div>
+        <div><b>80→95%</b><span>retention</span></div>
+      </div>
+    </section>
+
+    <section class="blk" style="padding-bottom:96px">
+      <span class="eyebrow">More work</span>
+      <div class="next">
+        <a href="../toolkit-builder/"><span class="label">Diligent · 2023–2024</span><b>Toolkit Builder →</b></a>
+        <a href="../hid/"><span class="label">HID Global · 2019–2021</span><b>HID SAFE Visitor Management →</b></a>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Akash Singh. Recreated visuals are labelled.</span>
+    <nav aria-label="Footer"><a href="../#work">Work</a><a href="../#about">About</a><a href="../Akash_Singh_CV.pdf">CV</a><a href="../#contact">Contact</a><a href="https://www.linkedin.com/in/akash02/" rel="noopener">LinkedIn</a></nav>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

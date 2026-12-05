@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toolkit Builder — Akash Singh, Staff Product Designer</title>
+<meta name="description" content="How I designed Diligent's Toolkit Builder: from six-month-plus email threads to a self-serve build, validate and publish platform. 1,483 installs, 448 customers, $2M+ pipeline.">
+<link rel="canonical" href="https://akashsingh-2.github.io/portfolio/toolkit-builder/">
+<meta name="theme-color" content="#fafbfc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d11" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Toolkit Builder — a case study by Akash Singh">
+<meta property="og:description" content="How I designed Diligent's Toolkit Builder: from six-month-plus email threads to a self-serve build, validate and publish platform. 1,483 installs, 448 customers, $2M+ pipeline.">
+<meta property="og:image" content="https://akashsingh-2.github.io/portfolio/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="../"><img class="brand-pic" src="../assets/img/akash-avatar.webp" width="32" height="32" alt="">Akash Singh</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="../#work">Work</a>
+      <a href="../#about">About</a>
+      <a href="../Akash_Singh_CV.pdf">CV</a>
+      <a class="btn btn-primary" href="../#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <section class="cs-hero">
+      <a class="crumb" href="../#work">← All work</a><br>
+      <div class="tags"><span class="tag">Diligent</span><span class="tag">Governance, risk &amp; compliance</span><span class="tag">2023–2024</span><span class="tag ok">Shipped</span></div>
+      <h1 style="margin-top:24px">Toolkit Builder: from email threads to a self-serve platform</h1>
+      <p class="lead">Diligent's Marketplace sells toolkits: packaged compliance content, workflows and automation for areas like SOX. Building one used to take months to years of back-and-forth. I designed the platform that lets internal developers and partners build, validate, test and publish toolkits themselves.</p>
+      <div class="meta">
+        <div><span class="label">My role</span>Design lead, end to end: research, product framing, information architecture, interaction design, launch</div>
+        <div><span class="label">Team</span>Director of Product Management, Senior PM, 30+ engineers including staff engineers, architects and an engineering director</div>
+        <div><span class="label">Timeline</span>2023–2024, from 0 to 1 and into production</div>
+        <div><span class="label">Outcome</span>1,483 installs · 448 customers · $2M+ pipeline · +10% win rate</div>
+      </div>
+    </section>
+    <figure class="cs-cover">
+      <img src="../assets/img/tb-dashboard.webp" width="1135" height="768" alt="Toolkit Builder home: summary tiles for all, in-progress, Marketplace and error toolkits above a table of SOX Storyboard Toolkit submissions with plain-language status descriptions">
+    </figure>
+    <p class="small">Shipped home screen, built on Diligent's Atlas design system. Each row says in plain language what is happening to the toolkit and what to do next.</p>
+  </div>
+
+  <div class="wrap cs-grid">
+    <aside class="toc" aria-label="On this page">
+      <span class="label">On this page</span>
+      <ol>
+        <li><a href="#problem">The problem</a></li>
+        <li><a href="#reframe">The reframe</a></li>
+        <li><a href="#decision">The hard call</a></li>
+        <li><a href="#tradeoff">Trade-off accepted</a></li>
+        <li><a href="#system">Lifecycle system</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#reflect">Looking back</a></li>
+        <li><a href="#concept">AI-native concept</a></li>
+      </ol>
+    </aside>
+
+    <div>
+      <div class="chapter">
+        <span class="tag ok">Part 1 · Shipped</span>
+        <h2>What I designed and shipped</h2>
+      </div>
+
+      <section class="blk" id="problem">
+        <span class="eyebrow">The problem</span>
+        <h3>There was no process. There were email threads.</h3>
+        <p>A Diligent team or partner who wanted to publish a toolkit had no product to do it in. Requirements, files and approvals moved over email, followed by chasing. Because requirements kept changing along the way, a single toolkit took at least six months, and some took up to two and a half years.</p>
+        <p>That slowed down the Marketplace, which only grew as fast as Diligent could produce content. It also meant nobody could answer the most basic question: where is my toolkit right now?</p>
+        <div class="stats accent">
+          <div><b>6 mo</b><span>minimum time to publish one toolkit</span></div>
+          <div><b>2.5 yrs</b><span>at the long end</span></div>
+          <div><b>0</b><span>shared view of build or review status</span></div>
+          <div><b>Email</b><span>where requirements, files and approvals lived</span></div>
+        </div>
+        <h4 style="margin:48px 0 16px">Who it was for</h4>
+        <div class="grid3">
+          <div class="panel"><h4>Diana</h4><span class="role">internal developer</span><p>Reuses templates and builds compliance mappings. Needs to know straight away when a build breaks, and why.</p></div>
+          <div class="panel"><h4>Spencer</h4><span class="role">senior product manager</span><p>Defines toolkit scope and checks acceptance criteria. Needs status he can trust without chasing anyone.</p></div>
+          <div class="panel"><h4>Ákos</h4><span class="role">partner architect</span><p>Onboards through a sandbox and publishes to the Marketplace. Needs clear rules before he submits, not after he's rejected.</p></div>
+        </div>
+      </section>
+
+      <section class="blk" id="reframe">
+        <span class="eyebrow">The reframe</span>
+        <h3>A workflow problem, not a UI problem</h3>
+        <p>The first brief read like a request for a builder screen. Interviews, workflow-friction analysis and benchmarking showed the real gap was everything around the screen: packaging, validation, review, versioning and publishing. So I framed Toolkit Builder as a platform with one guided path from creation to the Marketplace. A drag-and-drop canvas would have been only one step in it.</p>
+        <div class="table-wrap" style="margin-top:28px">
+          <table class="compare">
+            <caption class="sr">How leading GRC tools approach building compliance content</caption>
+            <thead><tr><th scope="col">Product</th><th scope="col">How content gets built</th></tr></thead>
+            <tbody>
+              <tr><td>Workiva</td><td>Spreadsheet-like</td></tr>
+              <tr><td>MetricStream</td><td>Heavy on scripting</td></tr>
+              <tr><td>ServiceNow GRC</td><td>Schema-driven</td></tr>
+              <tr class="us"><td>Toolkit Builder</td><td>Visual, with a guided build → validate → publish flow</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small" style="margin-top:12px">From my benchmarking at the time.</p>
+      </section>
+
+      <section class="blk" id="decision">
+        <span class="eyebrow">The hard call</span>
+        <h3>When scope cuts broke the product, I tested it and escalated</h3>
+        <p>Leadership approved the vision design. During MVP planning, scope was then cut heavily to reduce engineering load. The cuts were meant to make delivery easier, but together they broke the end-to-end flow.</p>
+        <div class="decision">
+          <p class="q">A builder that can't validate or show status doesn't replace the email thread. It just adds a screen to it.</p>
+          <div class="grid">
+            <div><span class="label">What I did</span><p>Ran a quick test of the reduced flow to show where it broke, rather than arguing from opinion.</p></div>
+            <div><span class="label">How I escalated</span><p>Took the findings to stakeholders with an alternative scope, so the conversation was about options, not blame.</p></div>
+            <div><span class="label">What I protected</span><p>The validation sandbox stayed in the MVP as a P0, so builders could test a toolkit before submitting it.</p></div>
+            <div><span class="label">Why it mattered</span><p>Without it we would have shipped a builder nobody trusted enough to publish from.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="blk" id="tradeoff">
+        <span class="eyebrow">Trade-off accepted</span>
+        <h3>I wanted AI to do the heavy lifting. Product chose expert builders.</h3>
+        <p>My original direction kept the experience simple and used AI-assisted code verification to check toolkits automatically. Product leadership chose a different audience: skilled builders who understand the Diligent One platform and write automation for Robots in Python and HighBond Command Language (HCL), Diligent's Python library for audit and compliance automation.</p>
+        <p>The AI verification step was removed entirely. I accepted that and designed for experts: dense, honest status information, errors written in plain language instead of system codes, and versioning, rollback and error logs available at every step.</p>
+        <p class="note"><b>Why this matters:</b> the part that was cut is the part I later revisited on my own. That's Part 2.</p>
+      </section>
+
+      <section class="blk" id="system">
+        <span class="eyebrow">The lifecycle system</span>
+        <h3>The information architecture follows how a toolkit actually moves</h3>
+        <p>Instead of organising the product by feature, I organised it around the toolkit's lifecycle. Every screen answers two questions: where is this toolkit, and what do I do next?</p>
+        <div class="flow" data-animate aria-label="Toolkit lifecycle">
+          <span class="step">Create</span><span class="arr" aria-hidden="true">→</span>
+          <span class="step">Schema</span><span class="arr" aria-hidden="true">→</span>
+          <span class="step">Build</span><span class="arr" aria-hidden="true">→</span>
+          <span class="step">Validate &amp; test</span><span class="arr" aria-hidden="true">→</span>
+          <span class="step">Stage</span><span class="arr" aria-hidden="true">→</span>
+          <span class="step">Deploy</span>
+        </div>
+        <p class="small">Versioning, rollback and error logs are available at every step.</p>
+        <h4 style="margin:40px 0 6px">Seven states, each with one clear next action</h4>
+        <p class="small"><span class="rec">recreated</span>Rebuilt for this portfolio from my original state model.</p>
+        <div class="states">
+          <div class="state"><span class="dot err" aria-hidden="true">!</span><span class="t"><b>Validation failed</b><span>Shows which check failed and how to fix it</span></span></div>
+          <div class="state"><span class="dot ok" aria-hidden="true">✓</span><span class="t"><b>Submission passed</b><span>Ready to install in a test org</span></span></div>
+          <div class="state"><span class="dot prog" aria-hidden="true">…</span><span class="t"><b>Sent for review</b><span>Waiting for Diligent's review team</span></span></div>
+          <div class="state"><span class="dot warn" aria-hidden="true">↺</span><span class="t"><b>Needs improvements</b><span>A specific checklist: guide, tests, README, style</span></span></div>
+          <div class="state"><span class="dot ok" aria-hidden="true">✓</span><span class="t"><b>Approved</b><span>Marketplace rules explained before publishing</span></span></div>
+          <div class="state"><span class="dot ok" aria-hidden="true">★</span><span class="t"><b>Listed</b><span>Live on the Marketplace</span></span></div>
+          <div class="state"><span class="dot off" aria-hidden="true">–</span><span class="t"><b>Deprecated</b><span>Replaced by a newer version, with history kept</span></span></div>
+        </div>
+        <div class="grid3" style="margin-top:20px">
+          <div class="panel bone"><h4>Status buckets</h4><p>In progress, error and on the Marketplace. The home screen tiles double as filters.</p></div>
+          <div class="panel bone"><h4>Written for people</h4><p>"The toolkit bundle fails due to code validation errors" instead of an error code.</p></div>
+          <div class="panel bone"><h4>Guided from day 0</h4><p>An empty first-run state leads straight to a first submission.</p></div>
+        </div>
+      </section>
+
+      <section class="blk" id="impact">
+        <span class="eyebrow">Impact</span>
+        <h3>Adopted across the platform, and visible in sales</h3>
+        <div class="stats">
+          <div><b>1,483</b><span>toolkit installations</span></div>
+          <div><b>448</b><span>active customers</span></div>
+          <div><b>$2M+</b><span>sales pipeline across 16 opportunities</span></div>
+          <div><b>+10%</b><span>increase in win rate</span></div>
+        </div>
+        <p style="margin-top:24px">Publishing moved from email threads into one product with shared status, so partners and internal teams can see where every toolkit stands without asking anyone.</p>
+      </section>
+
+      <section class="blk" id="reflect">
+        <span class="eyebrow">Looking back</span>
+        <h3>What I'd do differently</h3>
+        <p>I'd bring the engineering leads into the vision work earlier, so the hard scope conversations happen before approval rather than after it. I'd also instrument the publishing funnel from day one, so that time-to-publish could be reported as a number, not just as a story.</p>
+      </section>
+
+      <div class="concept-zone">
+      <div class="chapter" id="concept">
+        <span class="tag concept">Part 2 · Concept · Self-initiated, not a Diligent product</span>
+        <h2>The part that was cut, revisited</h2>
+        <p class="lead">In 2025 I rebuilt Toolkit Builder on my own as a working prototype in code, to test what happens when AI does the heavy lifting I originally wanted, with guardrails strong enough for compliance work.</p>
+      </div>
+
+      <section class="blk">
+        <span class="eyebrow">Same users, same trust problem</span>
+        <h3>Describe the workflow. The AI drafts the toolkit. You stay in control.</h3>
+        <figure class="shot">
+          <div class="frame"><img src="../assets/img/ai-command.webp" width="1600" height="756" loading="lazy" alt="Prototype command screen asking 'What should this toolkit take off your plate?' with a request typed in and example prompts below"></div>
+          <figcaption>Command entry. Example prompts set expectations, and the footer says plainly that drafts are AI-generated and need review.</figcaption>
+        </figure>
+        <div class="grid2" style="margin-top:20px">
+          <figure class="shot plain" style="margin:0"><img src="../assets/img/ai-reasoning.webp" width="1200" height="1361" loading="lazy" alt="Drafted toolkit with a 'Why it's set up this way' reasoning panel, editable fields and capability toggles with a minimum-confidence slider"><figcaption>Every AI choice comes with a plain-language reason, and every field stays editable.</figcaption></figure>
+          <figure class="shot plain" style="margin:0"><img src="../assets/img/ai-guardrails.webp" width="1200" height="1012" loading="lazy" alt="Guardrails panel with approval required, confidence shown, an 80% escalation threshold and audit logging, plus a test suggestion at 82% confidence with Approve, Edit first and Escalate buttons"><figcaption>Guardrails are settings, not promises: approval, visible confidence, an escalation threshold and an audit log.</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="blk">
+        <span class="eyebrow">Designing the model's output, not just the screen</span>
+        <h3>The UI renders a strict JSON contract</h3>
+        <p>The model must return only valid JSON in a fixed shape, so the interface can render it directly and never has to guess. Reasoning is part of the contract, which is how the "why it's set up this way" panel always has something honest to say.</p>
+        <div class="code" role="region" aria-label="Excerpt of the prototype's output contract">
+          <div class="tabs" aria-hidden="true"><span class="on">output-contract.json</span></div>
+<pre><span class="c">// excerpt from the prototype's system prompt</span>
+{
+  <span class="k">"name"</span>: <span class="s">string</span>,            <span class="c">// under 6 words</span>
+  <span class="k">"domains"</span>: [<span class="s">"Governance"</span>, <span class="s">"Compliance"</span>, <span class="s">"Contracts"</span>, <span class="s">"Risk"</span>, <span class="s">"Identity security"</span>],
+  <span class="k">"capabilities"</span>: {
+    <span class="k">"Risk flagging"</span>: { <span class="k">"enabled"</span>: <span class="n">true</span>, <span class="k">"threshold"</span>: <span class="n">40–99</span> }, <span class="c">// …5 capabilities</span>
+  },
+  <span class="k">"guardrails"</span>: {
+    <span class="k">"requireApproval"</span>: <span class="n">true</span>,
+    <span class="k">"showConfidence"</span>: <span class="n">true</span>,
+    <span class="k">"escalationThreshold"</span>: <span class="n">40–95</span>,
+    <span class="k">"auditLog"</span>: <span class="n">true</span>
+  },
+  <span class="k">"reasoning"</span>: [<span class="s">"2–4 plain-language reasons"</span>]
+}</pre>
+        </div>
+        <div class="grid2" style="margin-top:20px">
+          <div class="panel"><h4>Friction scales with risk</h4><p>Below the escalation threshold the person approves, edits or escalates. Above it, actions run and stay reversible.</p></div>
+          <div class="panel"><h4>Refine, don't replace</h4><p>Follow-up commands adjust the draft. Fields the user didn't mention stay as they are.</p></div>
+          <div class="panel"><h4>Readable progress</h4><p>Drafting steps are named (reading, choosing, calibrating, drafting) instead of hidden behind a spinner.</p></div>
+          <div class="panel"><h4>Graceful fallback</h4><p>If the model can't be reached, a local draft is created and clearly labelled as one.</p></div>
+        </div>
+        <p style="margin-top:28px">Built in React with a live Claude call. The hosted demo runs in offline draft mode.</p>
+        <p><a class="btn btn-primary" href="https://akashsingh-2.github.io/toolkit-builder-ai/" rel="noopener">Try the live prototype <span class="ar" aria-hidden="true">↗</span></a></p>
+      </section>
+
+      </div>
+
+      <section class="blk">
+        <span class="eyebrow">Next case study</span>
+        <div class="next">
+          <a href="../citrix/"><span class="label">Citrix · 2021–2023</span><b>NetScaler ADM, reimagined →</b></a>
+          <a href="../hid/"><span class="label">HID Global · 2019–2021</span><b>HID SAFE Visitor Management →</b></a>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Akash Singh. Recreated visuals are labelled.</span>
+    <nav aria-label="Footer"><a href="../#work">Work</a><a href="../#about">About</a><a href="../Akash_Singh_CV.pdf">CV</a><a href="../#contact">Contact</a><a href="https://www.linkedin.com/in/akash02/" rel="noopener">LinkedIn</a></nav>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
